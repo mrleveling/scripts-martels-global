@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scripts Martels Global</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: #fff;
+}
+
+/* Intro Screen */
+#intro {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 9999;
+  animation: fadeOut 2s ease 4s forwards;
+}
+
+#intro h1 {
+  font-size: 1.8rem;
+  max-width: 700px;
+  opacity: 0;
+  animation: fadeIn 2s ease forwards;
+}
+
+/* Navbar */
+nav {
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.8);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Hero */
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+}
+
+/* Grid (Netflix style) */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #141414;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #000;
+}
+
+a.button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; visibility: hidden; }
+}
+
+/* Mobile */
+@media(max-width:600px){
+  .hero h2 { font-size: 1.8rem; }
+}
+</style>
+
+</head>
+<body>
+
+<div id="intro">
+  <h1>
+    A Premier source for elite scripts designed to ignite audience passion and drive commercial success
+  </h1>
+</div>
+
+<nav>
+  <div><strong>Scripts Martels Global</strong></div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <h2>Elite Scripts. Global Impact.</h2>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <p>Dive into a world of top-notch scripts tailored for professional use.</p>
+
+  <div class="grid">
+    <div class="card"><h3>FILM & TV</h3><p>Feature films, short films, series</p></div>
+    <div class="card"><h3>SKITS & SOCIALS</h3><p>TikTok, Instagram, YouTube</p></div>
+    <div class="card"><h3>ADS & BRANDS</h3><p>Commercials, Promos, Trailers</p></div>
+    <div class="card"><h3>MUSIC</h3><p>Concepts, performance scripts, lyrics</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Scripts</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Trance</h3>
+      <p>Action / Comedy</p>
+    </div>
+
+    <div class="card">
+      <h3>Wà-Wurà</h3>
+      <p>Horror / Drama</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+We are premier source for elite scripts built to sell, engineered to spark. Our stories ignite audience passion, shape culture, and drive commercial success across film, music, advertising, gaming, and more.  
+
+Every script we create is crafted with precision, originality, and impact. We don't just follow trends we set them, delivering narratives, move emotions, and leave lasting cultural footprints.  
+
+From screen to stage, from console to campaign, we bring visions to life with the power to inspire, entertain, and dominate the market. When the story has to work, we make it unforgettable.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Reach out directly:</p>
+
+  <a class="button" href="https://www.instagram.com/scriptsmartelsglobal" target="_blank">Instagram</a>
+  <a class="button" href="https://www.tiktok.com/@scriptsmartelsglobal" target="_blank">TikTok</a>
+</section>
+
+<footer>
+  <p>© 2026 Scripts Martels Global</p>
+</footer>
+
+</body>
+</html>
